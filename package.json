@@ -1,0 +1,20 @@
+{
+  "name": "oh-plg-esphome",
+  "private": "true",
+  "version": "1.0.8",
+  "description": "ESPHome devices via the native API (plaintext & noise encryption): sensors, binary/text sensors, switches, buttons, lights",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/run.js",
+    "build": "grunt build",
+    "compress": "grunt compress",
+    "checksum": "grunt checksum",
+    "release": "grunt release"
+  },
+  "author": "Marc Stirner <marc.stirner@open-haus.io>",
+  "license": "MIT",
+  "devDependencies": {
+    "grunt": "^1.6.1",
+    "grunt-contrib-uglify": "^5.2.2"
+  }
+}
